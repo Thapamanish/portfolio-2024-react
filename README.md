@@ -1,9 +1,9 @@
-# Earlier React Portfolio
+# Manish Thapa Portfolio · 2024 React Version
 
-> **Retired.** This earlier React portfolio is preserved for historical reference. The legacy custom domain could not be reached at retirement. [Visit the current portfolio](https://thapa-manish.com.np/).
+**Status** · Archived portfolio implementation.
 
-A historical React implementation of Manish Thapa's personal portfolio. It includes the site source, a Docker configuration, and a custom-domain configuration from that version.
+This earlier site used React to present projects and professional experience. The snapshot includes [the original source](src), its [development container build](Dockerfile), and a historic custom-domain configuration.
 
-[View the current portfolio](https://thapa-manish.com.np/).
+[Visit my current portfolio](https://thapa-manish.com.np/).
 
-The original project used Create React App. After installing the dependencies, `npm start` starts its development server. The historical build has not been retested on current Node.js.
+The historical project used Create React App with `npm install` and `npm start`. Its current runtime has not been verified, and the legacy hostname could not be reached during the archive review.
